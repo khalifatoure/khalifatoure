@@ -8,7 +8,7 @@
 
 | | Projet | En bref |
 |:-:|:--|:--|
-| <img src="https://khalifatoure.github.io/img/logos/wazuh.webp" width="32" alt="Wazuh"> | [SOC open source](https://khalifatoure.github.io/#soc) | Dix machines virtuelles, six attaques rejouées et détectées, une IA locale qui explique les alertes. [Lire le rapport](https://khalifatoure.github.io/docs/rapport-soc-khalifa-toure.pdf) |
+| <img src="https://khalifatoure.github.io/img/logos/wazuh.webp" width="32" alt="Wazuh"> | [SOC open source](https://khalifatoure.github.io/#soc) | Dix machines virtuelles, six attaques rejouées en laboratoire, une IA locale qui explique les alertes. [Lire le rapport](https://khalifatoure.github.io/docs/rapport-soc-khalifa-toure.pdf) |
 | <img src="https://khalifatoure.github.io/img/logos/gns3.webp" width="32" alt="GNS3"> | [Réseau iBGP](https://khalifatoure.github.io/#bgp) | Quatorze routeurs Cisco, IS-IS puis OSPF, refait ensuite sur Huawei |
 | <img src="https://khalifatoure.github.io/img/logos/opnsense.svg" width="32" alt="OPNsense"> | [Pare-feu par utilisateur](https://khalifatoure.github.io/#parefeu) | Proxmox, OPNsense et Zenarmor reliés à l'Active Directory, à trois |
 | <img src="https://khalifatoure.github.io/img/logos/roundcube.webp" width="32" alt="Roundcube"> | [Messagerie d'entreprise](https://khalifatoure.github.io/#mail) | Postfix, Dovecot et Roundcube, sous Debian 13 puis Rocky Linux 9 |
