@@ -26,4 +26,4 @@ Clique sur un badge pour le vérifier sur Credly.
 
 ## Me joindre
 
-[tourekhalifa17@gmail.com](mailto:tourekhalifa17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/khalifa-ababacar-tour%C3%A9) · [CV en PDF](https://khalifatoure.github.io/docs/cv-khalifa-ababacar-toure.pdf)
+[tourekhalifa17@gmail.com](mailto:tourekhalifa17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/khalifa-ababacar-tour%C3%A9)
