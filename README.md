@@ -1,6 +1,6 @@
 [![La page d'accueil de mon portfolio : un panneau de brassage dont chaque câble mène à un projet](portfolio.webp)](https://khalifatoure.github.io)
 
-Étudiant en Master 1 Réseaux à l'ISI, à Dakar, et actuellement en stage réseaux et support à l'UCAD. Je reste disponible pour des sollicitations ou un recrutement.
+Je suis disponible pour des sollicitations ou un recrutement.
 
 **[khalifatoure.github.io](https://khalifatoure.github.io)** : tire sur un câble pour ouvrir un projet.
 
